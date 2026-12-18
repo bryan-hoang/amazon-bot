@@ -10,13 +10,13 @@
 		"probe": "node scripts/probe.ts"
 	},
 	"dependencies": {
-		"commander": "15.0.0",
+		"commander": "15.1.0",
 		"playwright-core": "^1.64.0"
 	},
 	"devDependencies": {
-		"@lydell/node-pty": "1.2.0-beta.15",
-		"@types/node": "26.6.5",
-		"oxlint-tsgolint": "7.0.2004",
+		"@lydell/node-pty": "1.2.0-beta.18",
+		"@types/node": "26.6.12",
+		"oxlint-tsgolint": "7.0.2009",
 		"typescript": "^7.0.2",
 		"vite-plus": "catalog:"
 	}
