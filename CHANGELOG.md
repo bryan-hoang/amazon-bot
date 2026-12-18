@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.2](https://github.com/bryan-hoang/amazon-bot/compare/v0.2.1...v0.2.2) (2026-12-18)
+
+
+### Bug Fixes
+
+* **deps:** update non-major dependencies ([#15](https://github.com/bryan-hoang/amazon-bot/issues/15)) ([45ee5df](https://github.com/bryan-hoang/amazon-bot/commit/45ee5df68a51c65a966456ee04aaf6d5ed31ad1b))
+
 ## [0.2.1](https://github.com/bryan-hoang/amazon-bot/compare/v0.2.0...v0.2.1) (2026-10-25)
 
 
